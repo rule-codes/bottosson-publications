@@ -1,4 +1,4 @@
-# bottosson
+# bottosson-publications
 
 Shared root namespace for Björn Ottosson's documents.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/bottosson", branch: "main")`
-- `.product(name: "Bottosson", package: "bottosson")`
+- `.package(url: "https://github.com/rule-codes/bottosson-publications", branch: "main")`
+- `.product(name: "Bottosson", package: "bottosson-publications")`
 
 ## Products
 
